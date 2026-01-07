@@ -1,0 +1,16 @@
+V4.6
+Removed Ore detection when selling | Kept Ore type and search
+
+Made total mining time to seconds instead to minutes
+
+Fixed potions
+
+# 4.6 Patch 1
+- Presses stash before pressing sell.
+
+
+V4.7
+Added more images for gargantuan and heavenite
+added notification incase for users with gargantuan
+
+fixed reset favourite ores

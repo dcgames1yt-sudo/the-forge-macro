@@ -1,0 +1,24 @@
+﻿========================================
+NOTIFICATION DETECTION - SETUP
+========================================
+
+The AHK script now checks for notifications to detect if you got pushed back!
+
+SETUP:
+1. Take a screenshot of the mining notification
+2. Crop JUST the notification part
+3. Save it as: images\notification.png
+
+SETTINGS (in settings.ini):
+[NotificationDetection]
+enabled=1                        (1=on, 0=off)
+imagePath=images\notification.png
+timeoutSeconds=10                (how long to wait for notification)
+walkForwardSeconds=2.0           (how long to walk forward if pushed back)
+
+HOW IT WORKS:
+- After mining, it checks for the notification image
+- If found = you're mining properly
+- If NOT found = you got pushed back, walks forward automatically
+
+Just run your AHK script like normal with F1!
